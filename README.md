@@ -58,7 +58,7 @@ None of them is concerned by the March deadline. Ten websites is a very small sa
 
 Node.js (`tls`, `net`, no external dependency) · HTML/CSS/JavaScript · TLS 1.3 · X.509. Built with the help of an AI assistant (Claude).
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/jeancharles-simeon-8a33361b2/)
+**Contact:** contact.webpulselocal@gmail.com · [LinkedIn](https://www.linkedin.com/in/jeancharles-simeon-8a33361b2/)
 
 ---
 
@@ -92,4 +92,4 @@ Aucune n'est concernée par l'échéance de mars. Dix sites, c'est un très peti
 
 **Technique.** Node.js sans dépendance externe, HTML/CSS/JavaScript, TLS 1.3, X.509. Réalisé avec l'aide d'une IA (Claude).
 
-**Contact :** [LinkedIn](https://www.linkedin.com/in/jeancharles-simeon-8a33361b2/) · Journal du projet : [JOURNAL.md](JOURNAL.md)
+**Contact :** contact.webpulselocal@gmail.com · [LinkedIn](https://www.linkedin.com/in/jeancharles-simeon-8a33361b2/) · Journal du projet : [JOURNAL.md](JOURNAL.md)
